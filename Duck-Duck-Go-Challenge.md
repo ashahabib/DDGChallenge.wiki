@@ -1,5 +1,3 @@
-# Duck Duck Go Challenge #
-
 I had fun looking through the DuckDuckHack community and forum. Thanks for building a thoughtful community with a range of interests and ideas. Here are my thoughts on the current approach and two Instant Answer projects I am proposing to the community.
 
 ## Thoughts on Current Approach ##
