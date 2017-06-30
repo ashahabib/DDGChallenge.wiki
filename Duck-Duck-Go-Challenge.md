@@ -22,7 +22,7 @@ Here are two proposals for the community. After review, please select one propos
 
 **Purpose:**  Since we started our conversation around the search results of "lesbian", I thought it would be fun to propose an Instant Answer in the LGBT topic area. For LGBT people that are moving to a new place or traveling, searching for gay establishments in an area is still a top priority. This could simplify this search. 
 
-**Tools Necessary to Execute:**  This Instant Answer can start out as a Goodie with a JSON list of establishments for the largest gayborhoods in the US, but the finished form should be a Spice that uses the Yelp API to retrieve results. 
+**Tools Necessary to Execute:**  This Instant Answer will be a Spice that uses the Yelp API to retrieve results. 
 
 **Time Frame:**  Est. 3-4 weeks. This estimation includes time to become familiar with the DuckDuckGo landscape, the Instant Answer creation process, and the Yelp API. 
 
